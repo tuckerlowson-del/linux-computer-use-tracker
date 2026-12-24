@@ -75,6 +75,7 @@ def main():
         "last_checked": datetime.now(timezone.utc).isoformat(),
         "source_url": SOURCES[0],
         "excerpt": "",
+        "release_date": None,
         "error": None,
     }
     errors = []
