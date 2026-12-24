@@ -57,6 +57,18 @@ def find_announcement(text):
     return None
 
 
+def extract_release_date(text):
+    date_patterns = [
+        r"\\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\s+\\d{1,2},?\\s+\\d{4}\\b",
+        r"\\b\\d{4}-\\d{2}-\\d{2}\\b",
+    ]
+    for pattern in date_patterns:
+        match = re.search(pattern, text, flags=re.IGNORECASE)
+        if match:
+            return match.group(0)
+    return None
+
+
 def main():
     result = {
         "announcement_found": False,
@@ -76,7 +88,7 @@ def main():
                 result.update({
                     "announcement_found": True,
                     "source_url": url,
-                    "excerpt": excerpt[:650],
+                    "excerpt": excerpt[:650],\n                    "release_date": extract_release_date(excerpt),
                 })
                 break
         except Exception as exc:
