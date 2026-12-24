@@ -34,7 +34,7 @@ def get_text(url):
         raw = response.read().decode("utf-8", errors="replace")
     parser = TextExtractor()
     parser.feed(raw)
-    return re.sub(r"\\s+", " ", html.unescape(" ".join(parser.parts)))
+    return re.sub(r"\s+", " ", html.unescape(" ".join(parser.parts)))
 
 
 def find_announcement(text):
