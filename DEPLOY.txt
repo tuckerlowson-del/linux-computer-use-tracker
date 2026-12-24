@@ -1,0 +1,15 @@
+LINUX COMPUTER USE TRACKER
+
+This repository is deployed with GitHub Actions and GitHub Pages.
+
+AUTOMATIC UPDATES
+- GitHub Actions scans two official OpenAI release-note/changelog pages every 6 hours.
+- The website reloads status.json every 15 minutes while open.
+- The refresh button loads the latest published scan; it does not force a new scan.
+- GitHub scheduled workflows can occasionally be delayed. Use Actions > Run workflow for a manual scan.
+
+ESTIMATE
+The Jan–Jun 2027 window is a low-confidence independent guess, not an OpenAI date or promise.
+
+IMPORTANT LIMITATION
+The monitor looks for affirmative wording on the two official pages. A match is labelled as a possible announcement and should be verified by opening the official source. It cannot guarantee availability for every Linux distribution, region, plan, or account.
