@@ -89,7 +89,8 @@ def main():
                 result.update({
                     "announcement_found": True,
                     "source_url": url,
-                    "excerpt": excerpt[:650],\n                    "release_date": extract_release_date(excerpt),
+                    "excerpt": excerpt[:650],
+                    "release_date": extract_release_date(excerpt),
                 })
                 break
         except Exception as exc:
