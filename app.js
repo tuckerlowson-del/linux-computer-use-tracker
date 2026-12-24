@@ -16,6 +16,14 @@ function render(data) {
     ? 'A possible Linux Computer Use announcement was detected. Verify the source and rollout details.'
     : 'No affirmative Linux desktop Computer Use announcement was found in the sources checked.';
   $('statusIcon').textContent = announced ? '✓' : '⌛';
+  $('estimateDate').textContent = announced
+    ? (data.release_date || 'Announcement found')
+    : 'Jan – Jun 2027';
+  $('estimateCopy').textContent = announced
+    ? (data.release_date
+        ? 'Official release date detected in an OpenAI announcement. Open the source to verify rollout and availability details.'
+        : 'OpenAI wording matching Linux Computer Use was detected, but no exact release date was found in the announcement text.')
+    : 'My cautious estimate for a possible Linux desktop-app rollout. OpenAI has not published a release date, so treat this as a guess—not a promise.';
   $('statusDot').style.background = announced ? '#80f0c0' : '#f2bd69';
   $('statusDot').style.boxShadow = announced ? '0 0 12px #80f0c0' : '0 0 12px #f2bd69';
   $('checkedAt').textContent = `Last checked: ${formatDate(data?.last_checked)}`;
