@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Track OpenAI Computer Use support for the ChatGPT Linux desktop app.">
+  <title>Linux Computer Use Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#top" aria-label="Linux Computer Use Tracker home"><span class="brand-mark">⌘</span><span>LINUX<span class="brand-muted"> / TRACKER</span></span></a>
+    <div class="live-pill"><span class="pulse"></span> LIVE MONITOR</div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> OPENAI · CHATGPT DESKTOP · LINUX</div>
+      <h1>Computer Use<br><span>on Linux.</span></h1>
+      <p class="hero-copy">A live watchtower for the feature that lets Codex see, click and type in desktop applications. No rumours presented as facts. Just the official signal.</p>
+      <div class="status-card" aria-live="polite">
+        <div class="status-top"><span class="status-label">CURRENT OFFICIAL STATUS</span><span class="status-dot" id="statusDot"></span></div>
+        <div class="status-main"><div><div class="status-title" id="statusTitle">Checking official sources…</div><div class="status-sub" id="statusSub">Loading the latest published scan.</div></div><div class="status-icon" id="statusIcon">⌛</div></div>
+        <div class="status-bottom"><span id="checkedAt">Last checked: waiting for first check</span><span class="source-tag">OFFICIAL SOURCES</span></div>
+      </div>
+    </section>
+    <section class="grid">
+      <article class="panel estimate-panel">
+        <div class="panel-head"><span class="panel-kicker">01 / ROUGH ESTIMATE</span><span class="confidence">LOW CONFIDENCE</span></div>
+        <div class="estimate-date" id="estimateDate">Jan – Jun <span>2027</span></div>
+        <p class="panel-copy">My cautious estimate for a possible Linux desktop-app rollout. OpenAI has not published a release date, so treat this as a guess—not a promise.</p>
+        <div class="confidence-track"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="track-labels"><span>Speculative</span><span>Official date: none</span></div>
+      </article>
+      <article class="panel feature-panel">
+        <div class="panel-head"><span class="panel-kicker">02 / WHAT'S INCLUDED</span><span class="mini-badge">LINUX PREVIEW</span></div>
+        <ul class="feature-list">
+          <li><span class="check">✓</span><span><b>ChatGPT + Codex</b><small>Available in the Linux desktop preview on supported distributions.</small></span></li>
+          <li><span class="check">✓</span><span><b>Browser actions</b><small>Work with pages in the built-in browser or supported browser setup.</small></span></li>
+          <li><span class="pending">…</span><span><b>Control other desktop apps</b><small>Native Linux Computer Use has not yet been announced.</small></span></li>
+        </ul>
+      </article>
+    </section>
+    <section class="panel monitor-panel">
+      <div class="panel-head"><span class="panel-kicker">03 / AUTOMATIC MONITOR</span><span class="refresh-label"><span class="refresh-dot"></span> CHECKS EVERY 6 HOURS</span></div>
+      <div class="monitor-row"><div><h2>Watching OpenAI's own words.</h2><p>The hosted tracker checks official release notes on a schedule, then publishes the latest result here. This page refreshes its status data every 15 minutes while open.</p></div><button id="refreshBtn" class="refresh-btn" type="button"><span>↻</span> Refresh status</button></div>
+      <div id="announcement" class="announcement hidden"></div>
+      <div class="source-links"><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener">ChatGPT release notes ↗</a><a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener">ChatGPT & Codex changelog ↗</a></div>
+      <p class="fine-print" id="monitorNote">The scheduled scan runs every 6 hours. Refresh status loads the latest published scan; it does not start a new GitHub Actions run.</p>
+    </section>
+    <footer class="footer"><div class="footer-brand">⌘ <b>LINUX / TRACKER</b></div><span>Independent fan-made tracker · Not affiliated with OpenAI</span><span id="updatedStamp">STATUS DATA: —</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
